@@ -37245,7 +37245,7 @@ var cL = class extends De {
         }
     }
     async init() {
-        console.log("set!", this);
+        console.log("set", this);
         window.client = this;
         Hc(`Client`),
         zc(`Client`, `Initializing game...`),
