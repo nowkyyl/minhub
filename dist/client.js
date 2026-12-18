@@ -37121,6 +37121,11 @@ function sL() {
     }
     )
 }
+
+console.log("[Minhub] window:", window);
+console.log("[Minhub] globalThis:", globalThis);
+console.log("[Minhub] context:", window === globalThis);
+
 var cL = class extends De {
     Br;
     Hf;
@@ -37245,7 +37250,6 @@ var cL = class extends De {
         }
     }
     async init() {
-        console.log("set", this);
         window.client = this;
         Hc(`Client`),
         zc(`Client`, `Initializing game...`),
