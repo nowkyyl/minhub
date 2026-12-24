@@ -51829,7 +51829,21 @@ function b$(e, t) {
     var D = y$()
       , ae = F(D)
       , oe = e => {
-
+        lR(e, {
+            padding: `var(--padding-lg)`,
+            gap: `var(--gap-lg)`,
+            middle_center_direction: `column`,
+            $$slots: {
+                top_left: !0,
+                top_right: !0,
+                middle_left: !0,
+                middle_right: !0,
+                middle_center: !0,
+                bottom_left: !0,
+                bottom_right: !0,
+                bottom_center: !0
+            }
+        })
     }
     ;
     G(ae, e => {
