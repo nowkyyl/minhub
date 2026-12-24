@@ -46766,46 +46766,6 @@ function QG(e, t) {
 }
 var $G = H(`<div><div class="adFrame svelte-1ya4ip4"><!></div></div>`);
 function eK(e, t) {
-    k(t, !0);
-    let n = J(t, `class`, 3, ``)
-      , r = !zm();
-    var i = _a()
-      , a = F(i)
-      , o = e => {
-        var r = $G();
-        let i;
-        var a = P(r);
-        let o;
-        Ba(P(a), () => t.children ?? lt),
-        O(a),
-        O(r),
-        z( () => {
-            K(r, 1, fo([`adSlot`, n()]), `svelte-1ya4ip4`),
-            i = yo(r, ``, i, {
-                width: `${t.width * t.scale}px`,
-                height: `${t.height * t.scale}px`
-            }),
-            q(a, `id`, t.id),
-            o = yo(a, ``, o, {
-                width: `${t.width ?? ``}px`,
-                height: `${t.height ?? ``}px`,
-                "min-width": `${t.width ?? ``}px`,
-                "min-height": `${t.height ?? ``}px`,
-                "max-width": `${t.width ?? ``}px`,
-                "max-height": `${t.height ?? ``}px`,
-                transform: t.scale < 1 ? `scale(${t.scale})` : void 0
-            })
-        }
-        ),
-        U(e, r)
-    }
-    ;
-    G(a, e => {
-        r && e(o)
-    }
-    ),
-    U(e, i),
-    A()
 }
 function tK(e) {
     let t = e.match(/^v(\d+)_(\d+)(?:_(\d+))?$/);
@@ -51833,6 +51793,506 @@ function b$(e, t) {
             padding: `var(--padding-lg)`,
             gap: `var(--gap-lg)`,
             middle_center_direction: `column`,
+            top_left: e => {
+                var t = _a()
+                  , n = F(t)
+                  , r = e => {
+                    yK(e, {})
+                }
+                ;
+                G(n, e => {
+                    Wy.visible || e(r)
+                }
+                ),
+                U(e, t)
+            }
+            ,
+            top_right: e => {
+                var t = _a()
+                  , r = F(t)
+                  , i = e => {
+                    var t = u$()
+                      , r = F(t)
+                      , i = e => {
+                        var t = a$();
+                        let r;
+                        var i = P(t)
+                          , a = I(i, !0)
+                          , o = L(i, 2);
+                        kY(o, {});
+                        var s = L(o, 2)
+                          , c = e => {
+                            var t = i$()
+                              , r = I(L(P(t), 2), !0);
+                            O(t),
+                            z( (e, n) => {
+                                q(t, `aria-label`, e),
+                                W(r, n)
+                            }
+                            , [ () => n()(`menu:getFreeGems`), () => n()(`menu:getFreeGems`)]),
+                            V(`click`, t, ie),
+                            U(e, t)
+                        }
+                        ;
+                        G(s, e => {
+                            WK && e(c)
+                        }
+                        );
+                        var l = L(s, 2)
+                          , u = P(l)
+                          , d = L(P(u), 2)
+                          , f = I(d, !0)
+                          , p = I(L(d, 2), !0);
+                        O(u);
+                        var m = L(u, 2)
+                          , h = L(P(m), 2)
+                          , g = I(h, !0)
+                          , _ = I(L(h, 2), !0);
+                        O(m);
+                        var v = L(m, 2)
+                          , y = P(v);
+                        tH(P(y), {
+                            size: `100%`,
+                            strokeWidth: 2.4
+                        }),
+                        O(y);
+                        var b = L(y, 2)
+                          , x = I(b, !0)
+                          , S = I(L(b, 2), !0);
+                        O(v);
+                        var C = L(v, 2)
+                          , w = P(C);
+                        FB(P(w), {
+                            size: `100%`,
+                            strokeWidth: 2.4
+                        }),
+                        O(w);
+                        var T = L(w, 2)
+                          , ee = I(T, !0)
+                          , te = I(L(T, 2), !0);
+                        O(C);
+                        var E = L(C, 2)
+                          , ne = P(E);
+                        GV(P(ne), {
+                            size: `100%`,
+                            strokeWidth: 2.4
+                        }),
+                        O(ne);
+                        var re = L(ne, 2)
+                          , D = I(re, !0)
+                          , ae = I(L(re, 2), !0);
+                        O(E);
+                        var oe = L(E, 2)
+                          , se = P(oe);
+                        VR(P(se), {
+                            size: `100%`,
+                            strokeWidth: 2.4
+                        }),
+                        O(se);
+                        var ce = L(se, 2)
+                          , le = I(ce, !0)
+                          , ue = I(L(ce, 2), !0);
+                        O(oe),
+                        O(l),
+                        O(t),
+                        z( (e, n, i, o, s, c, l, d, h, y, b, w, T, ne, re, ie, se, ce, de) => {
+                            r = K(t, 1, `menuBox menuAccountShopBox svelte-ynkhe6`, null, r, {
+                                touch: $.SDK.isMobile
+                            }),
+                            W(a, e),
+                            q(u, `aria-label`, n),
+                            W(f, i),
+                            W(p, o),
+                            q(m, `aria-label`, s),
+                            W(g, c),
+                            W(_, l),
+                            q(v, `aria-label`, d),
+                            W(x, h),
+                            W(S, y),
+                            q(C, `aria-label`, b),
+                            W(ee, w),
+                            W(te, T),
+                            q(E, `aria-label`, ne),
+                            W(D, re),
+                            W(ae, ie),
+                            q(oe, `aria-label`, se),
+                            W(le, ce),
+                            W(ue, de)
+                        }
+                        , [ () => n()(`menu:accountShop`), () => n()(`menu:shop`), () => n()(`menu:shop`), () => n()(`menu:shop`), () => n()(`inventory:title`), () => n()(`inventory:title`), () => n()(`menu:inventoryShort`), () => n()(`accounts:leaderboard.title`), () => n()(`accounts:leaderboard.title`), () => n()(`menu:leaderboardShort`), () => n()(`progression:achievements.title`), () => n()(`progression:achievements.title`), () => n()(`progression:achievements.short`), () => n()(`progression:passes.title`), () => n()(`progression:passes.title`), () => n()(`progression:passes.title`), () => n()(`progression:bestiary.title`), () => n()(`progression:bestiary.title`), () => n()(`progression:bestiary.short`)]),
+                        V(`click`, u, () => uq()),
+                        V(`click`, m, () => Gj()),
+                        V(`click`, v, function(...e) {
+                            GJ?.apply(this, e)
+                        }),
+                        V(`click`, C, function(...e) {
+                            _F?.apply(this, e)
+                        }),
+                        V(`click`, E, function(...e) {
+                            fI?.apply(this, e)
+                        }),
+                        V(`click`, oe, function(...e) {
+                            vF?.apply(this, e)
+                        }),
+                        U(e, t)
+                    }
+                    ;
+                    G(r, e => {
+                        Ty.hideAccountFeatures || e(i)
+                    }
+                    );
+                    var a = L(r, 2);
+                    let o;
+                    var s = P(a)
+                      , c = I(s, !0)
+                      , l = L(s, 2)
+                      , u = P(l)
+                      , d = L(u, 2)
+                      , f = L(d, 2)
+                      , p = L(f, 2);
+                    O(l);
+                    var m = L(l, 2)
+                      , h = e => {
+                        U(e, o$())
+                    }
+                      , g = j( () => !zm());
+                    G(m, e => {
+                        B(g) && e(h)
+                    }
+                    );
+                    var _ = L(m, 2)
+                      , v = e => {
+                        var t = s$()
+                          , r = P(t)
+                          , i = I(r, !0);
+                        O(t),
+                        z(e => W(i, e), [ () => n()(`menu:androidApp`)]),
+                        V(`click`, r, function(...e) {
+                            jP?.apply(this, e)
+                        }),
+                        U(e, t)
+                    }
+                      , y = j( () => AP());
+                    G(_, e => {
+                        B(y) && e(v)
+                    }
+                    );
+                    var b = L(_, 2)
+                      , x = P(b)
+                      , S = I(x, !0)
+                      , C = L(x, 2)
+                      , w = e => {
+                        var t = c$()
+                          , r = I(t, !0);
+                        z(e => W(r, e), [ () => n()(`menu:moreIoGames`)]),
+                        U(e, t)
+                    }
+                    ;
+                    G(C, e => {
+                        Cl.PLATFORM_ENV !== `CrazyGames` && e(w)
+                    }
+                    ),
+                    O(b),
+                    O(a);
+                    var T = L(a, 2)
+                      , ee = e => {
+                        var t = l$()
+                          , r = I(t, !0);
+                        z(e => W(r, e), [ () => n()(`menu:playersOnline`, {
+                            count: Ty.playerCount
+                        })]),
+                        U(e, t)
+                    }
+                    ;
+                    G(T, e => {
+                        Ty.playerCount !== null && e(ee)
+                    }
+                    ),
+                    z( (e, t, n, r, i, s) => {
+                        o = K(a, 1, `menuBox communityBox svelte-ynkhe6`, null, o, {
+                            touch: $.SDK.isMobile
+                        }),
+                        W(c, e),
+                        q(u, `title`, t),
+                        q(d, `title`, n),
+                        q(f, `title`, r),
+                        q(p, `title`, i),
+                        W(S, s)
+                    }
+                    , [ () => n()(`menu:community`), () => n()(`menu:social.discord`), () => n()(`menu:social.youtube`), () => n()(`menu:social.reddit`), () => n()(`menu:social.fandom`), () => n()(`menu:infosSupport`)]),
+                    U(e, t)
+                }
+                ;
+                G(r, e => {
+                    Wy.visible || e(i)
+                }
+                ),
+                U(e, t)
+            }
+            ,
+            middle_left: e => {
+                var t = _a()
+                  , n = F(t)
+                  , r = e => {
+                    eK(e, {
+                        id: `left_ad_160x600`,
+                        width: 160,
+                        height: 600,
+                        get scale() {
+                            return B(d)
+                        }
+                    })
+                }
+                  , i = j( () => Wy.visible && Yy());
+                G(n, e => {
+                    B(i) && e(r)
+                }
+                ),
+                U(e, t)
+            }
+            ,
+            middle_right: e => {
+                var t = _a()
+                  , n = F(t)
+                  , r = e => {
+                    eK(e, {
+                        id: `right_ad_160x600`,
+                        width: 160,
+                        height: 600,
+                        get scale() {
+                            return B(d)
+                        }
+                    })
+                }
+                  , i = j( () => Wy.visible && Yy());
+                G(n, e => {
+                    B(i) && e(r)
+                }
+                ),
+                U(e, t)
+            }
+            ,
+            middle_center: e => {
+                var t = _a()
+                  , r = F(t)
+                  , i = e => {
+                    _Q(e, {})
+                }
+                  , s = e => {
+                    var t = h$()
+                      , r = F(t);
+                    let i;
+                    var s = L(r, 2);
+                    let u;
+                    var d = P(s)
+                      , f = L(d, 2)
+                      , g = P(f);
+                    qQ(g, {
+                        get mode() {
+                            return B(p)
+                        }
+                    });
+                    var b = L(g, 2)
+                      , S = P(b);
+                    Vz(P(S), {
+                        size: `100%`
+                    }),
+                    O(S);
+                    var w = L(S, 2);
+                    n$(w, {
+                        get mode() {
+                            return B(p)
+                        }
+                    });
+                    var ee = L(w, 2);
+                    _V(P(ee), {
+                        size: `100%`
+                    }),
+                    O(ee),
+                    O(b);
+                    var ie = L(b, 2)
+                      , D = P(ie)
+                      , ae = P(D)
+                      , oe = e => {
+                        var t = d$();
+                        let r, i;
+                        var a = P(t);
+                        Lo(a),
+                        O(t),
+                        z( (e, n, o, s) => {
+                            r = K(t, 1, `nameColorSwatch svelte-ynkhe6`, null, r, {
+                                saving: B(y)
+                            }),
+                            q(t, `title`, e),
+                            i = yo(t, ``, i, {
+                                "background-color": n
+                            }),
+                            Ro(a, o),
+                            a.disabled = B(y),
+                            q(a, `aria-label`, s)
+                        }
+                        , [ () => h(B(v)).toUpperCase(), () => h(B(v)), () => h(B(v)), () => n()(`menu:nameColorLabel`)]),
+                        V(`change`, a, x),
+                        U(e, t)
+                    }
+                    ;
+                    G(ae, e => {
+                        B(_) && e(oe)
+                    }
+                    );
+                    var se = L(ae, 2)
+                      , ce = e => {
+                        var t = f$()
+                          , r = P(t)
+                          , i = I(r, !0)
+                          , a = L(r, 2)
+                          , o = P(a);
+                        dz(L(o), {
+                            size: `1.1em`,
+                            strokeWidth: 3,
+                            "aria-hidden": `true`
+                        }),
+                        O(a),
+                        O(t),
+                        z( (e, t) => {
+                            W(i, e),
+                            W(o, `${t ?? ``} `)
+                        }
+                        , [ () => n()(`menu:playingAs`, {
+                            name: `mope.io`
+                        }), () => n()(`menu:nameLogIn`)]),
+                        V(`click`, t, c),
+                        U(e, t)
+                    }
+                      , le = e => {
+                        var t = p$();
+                        Lo(t),
+                        Zo(t, e => N(a, e), () => B(a)),
+                        z(e => {
+                            q(t, `placeholder`, e),
+                            q(t, `maxlength`, B(m))
+                        }
+                        , [ () => n()(`menu:username`)]),
+                        V(`input`, t, T),
+                        Go(t, () => Ty.username, e => Ty.username = e),
+                        U(e, t)
+                    }
+                    ;
+                    G(se, e => {
+                        B(o) ? e(ce) : e(le, -1)
+                    }
+                    ),
+                    O(D);
+                    var ue = L(D, 2)
+                      , de = e => {
+                        eK(e, {
+                            id: `ad_300x250`,
+                            class: `centerAdSlot`,
+                            width: 300,
+                            height: 250,
+                            get scale() {
+                                return B(l)
+                            },
+                            children: (e, t) => {
+                                U(e, m$())
+                            }
+                            ,
+                            $$slots: {
+                                default: !0
+                            }
+                        })
+                    }
+                    ;
+                    G(ue, e => {
+                        $.SDK.isMobile || e(de)
+                    }
+                    );
+                    var fe = L(ue, 2);
+                    XQ(fe, {});
+                    var pe = L(fe, 2);
+                    let me;
+                    var he = I(pe, !0);
+                    O(ie),
+                    O(f),
+                    O(s),
+                    XX(L(s, 2), {}),
+                    Xt(2),
+                    z( (e, t, n) => {
+                        i = K(r, 1, `columnClearance svelte-ynkhe6`, null, i, {
+                            touch: $.SDK.isMobile
+                        }),
+                        u = K(s, 1, `menuBox svelte-ynkhe6`, null, u, {
+                            centerBoxTouch: $.SDK.isMobile
+                        }),
+                        q(S, `title`, e),
+                        q(ee, `title`, t),
+                        q(pe, `aria-busy`, B(E)),
+                        me = K(pe, 1, `svelte-ynkhe6`, null, me, {
+                            busy: B(E),
+                            stateful: n,
+                            cooling: B(te) > 0
+                        }),
+                        W(he, B(ne))
+                    }
+                    , [ () => n()(`menu:controls.spectate`), () => n()(`menu:controls.settings`), () => B(ne) !== n()(`menu:play`)]),
+                    V(`click`, d, e => C(e.currentTarget)),
+                    V(`click`, S, function(...e) {
+                        Iy?.apply(this, e)
+                    }),
+                    V(`click`, ee, () => Qm.showSettings = !0),
+                    aa(`submit`, ie, re),
+                    U(e, t)
+                }
+                ;
+                G(r, e => {
+                    Wy.visible ? e(i) : e(s, -1)
+                }
+                ),
+                U(e, t)
+            }
+            ,
+            bottom_left: e => {
+                U(e, g$())
+            }
+            ,
+            bottom_right: e => {
+                var t = _$()
+                  , r = P(t)
+                  , i = I(r, !0)
+                  , a = I(L(r, 2), !0);
+                O(t),
+                z( (e, t) => {
+                    W(i, e),
+                    W(a, t)
+                }
+                , [ () => n()(`menu:privacyPolicy`), () => n()(`menu:termsOfUse`)]),
+                U(e, t)
+            }
+            ,
+            bottom_center: e => {
+                {
+                    let t = j( () => Wy.visible && !Xy.bottomFits ? `adHidden` : ``);
+                    eK(e, {
+                        id: `ad_728x90`,
+                        get class() {
+                            return B(t)
+                        },
+                        width: 728,
+                        height: 90,
+                        get scale() {
+                            return B(u)
+                        },
+                        children: (e, t) => {
+                            U(e, v$())
+                        }
+                        ,
+                        $$slots: {
+                            default: !0
+                        }
+                    })
+                }
+            }
+            ,
             $$slots: {
                 top_left: !0,
                 top_right: !0,
@@ -54676,58 +55136,6 @@ function o0(e, t) {
         padding: `var(--padding-lg)`,
         gap: `var(--gap-lg)`,
         middle_center_direction: `column`,
-        middle_left: e => {
-            var t = _a()
-              , n = F(t)
-              , r = e => {
-                eK(e, {
-                    id: `left_ad_160x600`,
-                    width: 160,
-                    height: 600,
-                    get scale() {
-                        return B(a)
-                    }
-                })
-            }
-            ;
-            G(n, e => {
-                o || e(r)
-            }
-            ),
-            U(e, t)
-        }
-        ,
-        middle_right: e => {
-            var t = _a()
-              , n = F(t)
-              , r = e => {
-                eK(e, {
-                    id: `right_ad_160x600`,
-                    width: 160,
-                    height: 600,
-                    get scale() {
-                        return B(a)
-                    }
-                })
-            }
-            ;
-            G(n, e => {
-                o || e(r)
-            }
-            ),
-            U(e, t)
-        }
-        ,
-        bottom_center: e => {
-            var t = a0()
-              , r = I(t, !0);
-            z(e => W(r, e), [ () => n()(`common:back`)]),
-            V(`click`, t, function(...e) {
-                Ly?.apply(this, e)
-            }),
-            U(e, t)
-        }
-        ,
         $$slots: {
             middle_left: !0,
             middle_right: !0,
