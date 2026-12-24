@@ -38453,6 +38453,8 @@ var $ = new AL
         height: 1500
     }
 };
+
+
 async function NL(e, t, n=ML) {
     let r = {};
     for (let[i,a] of Object.entries(n))
@@ -46766,6 +46768,7 @@ function QG(e, t) {
 }
 var $G = H(`<div><div class="adFrame svelte-1ya4ip4"><!></div></div>`);
 function eK(e, t) {
+
 }
 function tK(e) {
     let t = e.match(/^v(\d+)_(\d+)(?:_(\d+))?$/);
@@ -55136,6 +55139,58 @@ function o0(e, t) {
         padding: `var(--padding-lg)`,
         gap: `var(--gap-lg)`,
         middle_center_direction: `column`,
+        middle_left: e => {
+            var t = _a()
+              , n = F(t)
+              , r = e => {
+                eK(e, {
+                    id: `left_ad_160x600`,
+                    width: 160,
+                    height: 600,
+                    get scale() {
+                        return B(a)
+                    }
+                })
+            }
+            ;
+            G(n, e => {
+                o || e(r)
+            }
+            ),
+            U(e, t)
+        }
+        ,
+        middle_right: e => {
+            var t = _a()
+              , n = F(t)
+              , r = e => {
+                eK(e, {
+                    id: `right_ad_160x600`,
+                    width: 160,
+                    height: 600,
+                    get scale() {
+                        return B(a)
+                    }
+                })
+            }
+            ;
+            G(n, e => {
+                o || e(r)
+            }
+            ),
+            U(e, t)
+        }
+        ,
+        bottom_center: e => {
+            var t = a0()
+              , r = I(t, !0);
+            z(e => W(r, e), [ () => n()(`common:back`)]),
+            V(`click`, t, function(...e) {
+                Ly?.apply(this, e)
+            }),
+            U(e, t)
+        }
+        ,
         $$slots: {
             middle_left: !0,
             middle_right: !0,
